@@ -1,0 +1,72 @@
+.partners-section {
+  padding: 40px 20px;
+}
+
+.partners-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Petroge | UPI */
+  gap: 24px;
+}
+
+.partner-card {
+  display: grid;
+  grid-template-columns: 140px 1fr; /* logo | text */
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  background: #fff;
+}
+
+/* Logo */
+.partner-logo img {
+  width: 100%;
+  max-width: 120px;
+  height: auto;
+  object-fit: contain;
+}
+
+
+.partner-details h3 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 20px;
+}
+
+.partner-details p {
+  margin: 0;
+  color: #666;
+}
+
+.partners-section{
+  padding:30px 0;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.petroge .partner-logo{
+  background: #000;
+  padding:5px;
+}
+
+@media (max-width: 768px) {
+  .partners-list {
+    grid-template-columns: 1fr; /* stack cards vertically */
+  }
+
+  .partner-card {
+    display: flex;
+    flex-direction: column; /* logo on top, text below */
+    text-align: center;
+  }
+
+  .partner-logo {
+    margin-bottom: 12px;
+  }
+
+  .partner-logo img {
+    max-width: 140px;
+    margin: 0 auto;
+  }
+}
